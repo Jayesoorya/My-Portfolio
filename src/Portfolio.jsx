@@ -206,7 +206,7 @@ export default function Portfolio() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.5 }}
             >
-              Full Stack Developer focused on Backend Systems
+              Full Stack Developer
             </motion.h2>
 
             <motion.p
@@ -256,7 +256,7 @@ export default function Portfolio() {
               </a>
 
               <a
-                href="/Jayesoorya Resume.pdf"
+                href="/Jayesoorya_Resume.pdf"
                 download
                 className="border border-teal-600 text-teal-600 px-6 py-3 rounded-xl hover:bg-teal-600 hover:text-white transition flex items-center gap-2"
               >
