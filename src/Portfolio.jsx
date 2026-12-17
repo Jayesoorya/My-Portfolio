@@ -1,6 +1,7 @@
 import React, { useEffect, useState, useRef } from "react";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { motion } from "framer-motion";
+import { FaBriefcase } from "react-icons/fa";
 
 export default function Portfolio() {
   const [active, setActive] = useState("home");
@@ -163,7 +164,7 @@ export default function Portfolio() {
 
       {/* HERO */}
       // 1. section tag — bg-white → bg-[#f0faf7], add relative overflow-hidden
-      <section id="home" className="min-h-screen flex items-center pt-32 px-6 border-b border-gray-100 bg-[#f0faf7] relative overflow-hidden">
+      <section id="home" className="min-h-screen flex items-center pt-30 px-6 border-b border-gray-100 bg-[#f0faf7] relative overflow-hidden">
 
         {/* 2. ADD this canvas as the very first child inside the section */}
         <canvas ref={canvasRef} className="absolute inset-0 w-full h-full pointer-events-none" style={{ zIndex: 0 }} />
@@ -209,26 +210,54 @@ export default function Portfolio() {
               Full Stack Developer
             </motion.h2>
 
+            {/* INTRODUCTION */}
             <motion.p
-              className="text-gray-700 mb-4 text-lg"
+              className="text-gray-700 mb-4 text-lg leading-relaxed"
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.6 }}
             >
-              I build scalable and secure web applications using Laravel, REST APIs, and modern frontend technologies.
+              I'm a software developer passionate about building reliable,
+              scalable, and user-focused applications. I enjoy solving
+              technical challenges and turning ideas into functional software.
             </motion.p>
 
             <motion.p
-              className="text-gray-600 mb-6"
+              className="text-gray-600 mb-6 leading-relaxed"
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.7 }}
             >
-              Experienced in authentication systems (JWT), performance optimization, and building real-world applications from scratch.
+              With 1.5 years of professional software development experience,
+              I've worked on full-stack applications, API integrations,
+              database development, debugging, and application performance
+              improvements.
             </motion.p>
 
-            {/* SKILLS */}
+            {/* EXPERIENCE HIGHLIGHT */}
             <motion.div
+              className="inline-flex items-center gap-3 bg-white/90 border border-teal-200
+              shadow-md rounded-xl px-5 py-3 mb-7"
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.8 }}
+            >
+              <div className="bg-teal-100 p-3 rounded-full">
+                <FaBriefcase className="text-teal-700 text-xl" />
+              </div>
+
+              <div className="text-left">
+                <p className="text-gray-800 font-bold text-lg">
+                  1.5 Years
+                </p>
+                <p className="text-gray-500 text-xs">
+                  Professional Experience
+                </p>
+              </div>
+            </motion.div>
+
+            {/* SKILLS */}
+            {/* <motion.div
               className="flex flex-wrap gap-3 mb-8 text-sm"
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
@@ -239,7 +268,7 @@ export default function Portfolio() {
                   {skill}
                 </span>
               ))}
-            </motion.div>
+            </motion.div> */}
 
             {/* BUTTONS */}
             <motion.div
@@ -327,7 +356,7 @@ export default function Portfolio() {
 
                   <p className="text-gray-700 mb-4 
                   group-hover:text-gray-700 transition">
-                    Full-stack ticket management system with JWT authentication, REST APIs.
+                    Full-stack ticket management system using Laravel with JWT authentication, REST APIs.
                   </p>
 
                   <a
@@ -352,8 +381,8 @@ export default function Portfolio() {
       </section>
 
       {/* ABOUT */}
-      <section id="about" className="px-6 py-24 bg-white border-b border-gray-200">
-        <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+      <section id="about" className=" min-h-screen px-6 py-24 bg-white border-b border-gray-200 flex items-center">
+        <div className="max-w-6xl mx-auto w-full grid md:grid-cols-2 gap-12 items-center translate-y-6">
 
           {/* LEFT - IMAGE */}
           <div className="flex justify-center">
@@ -435,7 +464,7 @@ export default function Portfolio() {
 
 
       {/* FOOTER */}
-      <footer className="bg-teal-600 text-white py-8 mt-20">
+      <footer className="bg-teal-600 text-white py-8">
         <div className="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-6 items-center">
 
           {/* LEFT */}
